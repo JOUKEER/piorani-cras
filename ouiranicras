@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ouirani Cars - Location de Voitures à Agadir</title>
+<style>
+body {margin:0;font-family:Arial, sans-serif;background:#f4f4f4;color:#333}
+header {background:linear-gradient(90deg,#f59e0b,#ea580c);color:white;padding:60px 20px;text-align:center}
+header h1 {margin:0;font-size:48px}
+header p {font-size:20px;margin:10px 0}
+.btn {display:inline-block;margin-top:20px;padding:12px 25px;background:white;color:#ea580c;font-weight:bold;border-radius:30px;text-decoration:none}
+.section {padding:60px 20px;text-align:center}
+.cars {display:flex;flex-wrap:wrap;justify-content:center;gap:30px}
+.card {background:white;width:300px;border-radius:20px;box-shadow:0 10px 25px rgba(0,0,0,0.1);overflow:hidden}
+.card img {width:100%;height:200px;object-fit:cover}
+.card h3 {margin:15px 0}
+.price {color:#ea580c;font-weight:bold;margin-bottom:15px}
+.contact {background:#111;color:white}
+footer {background:#000;color:white;text-align:center;padding:20px}
+@media(max-width:768px){.cars{flex-direction:column;align-items:center}}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Ouirani Cars</h1>
+<p>Location de voitures à Agadir - Service rapide et fiable</p>
+<a href="tel:0613612850" class="btn">Réserver Maintenant</a>
+</header>
+
+<section class="section">
+<h2>Nos Véhicules Disponibles</h2>
+<div class="cars">
+
+<div class="card">
+<img src="https://source.unsplash.com/800x600/?renault,clio,5,2023" alt="Renault Clio 5">
+<h3>Renault Clio 5</h3>
+<p class="price">À partir de 300 DH / jour</p>
+</div>
+
+<div class="card">
+<img src="https://source.unsplash.com/800x600/?dacia,duster,2023" alt="Dacia Duster">
+<h3>Dacia Duster</h3>
+<p class="price">À partir de 400 DH / jour</p>
+</div>
+
+<div class="card">
+<img src="https://source.unsplash.com/800x600/?peugeot,208,2023" alt="Peugeot 208">
+<h3>Peugeot 208</h3>
+<p class="price">À partir de 300 DH / jour</p>
+</div>
+
+</div>
+</section>
+
+<section class="section contact">
+<h2>Contact</h2>
+<p>Téléphone : 0613612850</p>
+<p>Ville : Agadir</p>
+<p>Disponible 7j/7</p>
+</section>
+
+<footer>
+<p>© 2026 Ouirani Cars - Tous droits réservés</p>
+</footer>
+
+</body>
+</html>
